@@ -20,3 +20,7 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# Project-specific exclusions
+config.json
+C++_University_Code/
